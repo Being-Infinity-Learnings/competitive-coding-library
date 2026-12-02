@@ -7,6 +7,8 @@ class Edge {
     }
 }
 class KruskalMST {
+    // TIME:  ElogE + E = O(ElogE)
+    // SPACE:  E (edges) + V (DSU) = E + V = O(E + V)
     int kruskalsMST(List<Edge> edges, int numVertices) {
         // Sort edges by weight
         edges.sort((a, b) => a.weight - b.weight);
